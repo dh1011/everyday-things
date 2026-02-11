@@ -1,0 +1,11 @@
+flask
+openai
+pillow
+requests
+python-dotenv
+
+# dev / testing
+pytest
+pre-commit
+ruff
+bandit

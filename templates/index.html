@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Everyday Things We Ignore</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <!-- Settings screen -->
+  <div id="settings">
+    <h1>Everyday Things<br>We Ignore</h1>
+    <p>Enter your API keys to get started.</p>
+    <div class="key-group">
+      <label for="openai-key">OpenAI API Key</label>
+      <div class="key-input-row">
+        <input type="password" id="openai-key" placeholder="sk-...">
+        <span class="key-status" id="openai-status"></span>
+      </div>
+    </div>
+    <div class="key-group">
+      <label for="unsplash-key">Unsplash Access Key</label>
+      <div class="key-input-row">
+        <input type="password" id="unsplash-key" placeholder="Your Unsplash access key">
+        <span class="key-status" id="unsplash-status"></span>
+      </div>
+    </div>
+    <button id="save-btn" class="primary">Save &amp; Continue</button>
+  </div>
+
+  <!-- Landing screen -->
+  <div id="landing" class="hidden">
+    <h1>Everyday Things<br>We Ignore</h1>
+    <p>Rediscover the beauty hiding in plain sight.</p>
+    <button id="generate-btn">Generate</button>
+    <div id="progress" class="hidden">
+      <div id="progress-bar"><div id="progress-fill"></div></div>
+      <p id="progress-text">Thinking...</p>
+    </div>
+    <button id="change-keys-btn" class="link-btn">Change API Keys</button>
+  </div>
+
+  <div id="viewer" class="hidden"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
